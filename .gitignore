@@ -1,0 +1,50 @@
+﻿# React dependencies and builds
+**/node_modules/
+**/dist/
+**/.vite/
+**/coverage/
+**/dist.zip
+
+# React environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# .NET build files
+**/bin/
+**/obj/
+**/publish/
+**/TestResults/
+
+# IDE
+.vs/
+**/.vscode/
+*.user
+*.suo
+
+# Keep actual application configuration local
+**/appsettings.json
+**/appsettings.*.json
+!**/appsettings.example.json
+
+# Certificates and private keys
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+
+# Data Protection keys
+**/BankInsuranceKeys/
+**/DataProtectionKeys/
+key-*.xml
+
+# Logs
+*.log
+logs/
+
+# Backup files
+*.backup
+*.bak
+*.tmp
