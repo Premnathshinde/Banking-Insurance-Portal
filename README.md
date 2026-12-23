@@ -27,6 +27,23 @@ A unified Banking and Insurance Management Portal built using React and ASP.NET 
 - User Management
 - Role-Based Access Control
 
+## Application Screenshots
+
+### 1. Login Screen
+![Login Screen](screenshots/login-screen.png)
+
+### 2. Two-Factor Authentication
+![Two-Factor Authentication](screenshots/two-factor-authentication.png)
+
+### 3. Business Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 4. Customer Management
+![Customer Management](screenshots/customer-management.png)
+
+### 5. Policy Management
+![Policy Management](screenshots/policy-management.png)
+
 ## Project Structure
 
 - frontend/banking-insurance-ui - React frontend
